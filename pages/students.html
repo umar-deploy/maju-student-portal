@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Students - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MAJU</h2>
+      <nav>
+        <a class="nav-item" href="/teacher">Dashboard</a>
+        <a class="nav-item active" href="/students">Manage Students</a>
+        <a class="nav-item" href="/logout" onclick="return confirm('Are you sure you want to log out?')">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="row">
+        <h1>Student Records</h1>
+        <a class="button auto" href="/export">Export Excel</a>
+      </div>
+      <div class="card">
+        <form class="filters" method="get" action="/students">
+          <input name="search" value="{{search}}" placeholder="Search by name or student ID">
+          <select name="department">
+            <option value="">All Departments</option>
+            {{{options}}}
+          </select>
+          <button class="button">Search</button>
+        </form>
+        <div class="table-box">
+          <table>
+            <tr>
+              <th>Student ID</th><th>Full Name</th><th>Email</th>
+              <th>Department</th><th>Registration Date</th><th>Actions</th>
+            </tr>
+            {{{rows}}}
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

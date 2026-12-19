@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MAJU</h2>
+      <nav>
+        <a class="nav-item" href="/student">Dashboard</a>
+        <a class="nav-item active" href="/profile">My Profile</a>
+        <a class="nav-item" href="/logout" onclick="return confirm('Are you sure you want to log out?')">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1>My Profile</h1>
+      <div class="card">
+        <h3>Personal Information</h3>
+        <table class="info">
+          <tr><th>Student ID</th><td>{{id}}</td></tr>
+          <tr><th>Full Name</th><td>{{name}}</td></tr>
+          <tr><th>Email</th><td>{{email}}</td></tr>
+          <tr><th>Department</th><td>{{department}}</td></tr>
+          <tr><th>Registration Date</th><td>{{date}}</td></tr>
+        </table>
+        <p>To correct your record, please contact a teacher.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

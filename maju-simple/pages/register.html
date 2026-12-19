@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <h1>MAJU</h1>
+        <p>Muhammad Ali Jinnah University</p>
+        <div class="carousel">
+          <div class="slide"><h3>Learn</h3><p>Your academic journey starts here</p></div>
+          <div class="slide"><h3>Grow</h3><p>Build skills for your future</p></div>
+          <div class="slide"><h3>Achieve</h3><p>Reach your goals with MAJU</p></div>
+        </div>
+      </div>
+      <div class="auth-form">
+        <p class="portal-title">MAJU Student Management Portal</p>
+        <h2>Student Registration</h2>
+        <p class="message">{{message}}</p>
+        <form method="post" action="/register">
+          <label>Full Name <input name="name" value="{{name}}" required></label>
+          <label>Department
+            <select name="department" required>
+              <option value="">Select department</option>
+              {{{options}}}
+            </select>
+          </label>
+          <label>Email Address <input type="email" name="email" value="{{email}}" required></label>
+          <label>Password <input type="password" name="password" minlength="6" required></label>
+          <label>Confirm Password <input type="password" name="confirm" required></label>
+          <button class="button">Register</button>
+        </form>
+        <p>Already have an account? <a href="/">Login</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

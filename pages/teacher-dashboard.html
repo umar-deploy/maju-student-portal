@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MAJU</h2>
+      <nav>
+        <a class="nav-item active" href="/teacher">Dashboard</a>
+        <a class="nav-item" href="/students">Manage Students</a>
+    <form method="post" action="/logout"
+      onsubmit="return confirm('Are you sure you want to log out?')">
+  <button type="submit" class="nav-item logout-button">
+    Logout
+  </button>
+</form>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1>Welcome, Teacher!</h1>
+      <div class="cards">
+        <div class="card">Total Students<br><strong class="big">{{total}}</strong></div>
+      </div>
+      <div class="columns">
+        <div class="card">
+          <h3>Students by Department</h3>
+          <table>{{{departmentRows}}}</table>
+        </div>
+        <div class="card">
+          <h3>Recent Registrations</h3>
+          <table>{{{recentRows}}}</table>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

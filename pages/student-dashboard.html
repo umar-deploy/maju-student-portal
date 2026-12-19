@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MAJU</h2>
+      <nav>
+        <a class="nav-item active" href="/student">Dashboard</a>
+        <a class="nav-item" href="/profile">My Profile</a>
+        <form method="post" action="/logout"
+      onsubmit="return confirm('Are you sure you want to log out?')">
+  <button type="submit" class="nav-item logout-button">
+    Logout
+  </button>
+</form>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1>Welcome, {{name}}!</h1>
+      <p>Here's your academic overview</p>
+      <!-- Carousel: three slides that change by themselves (see style.css) -->
+      <div class="carousel banner">
+          <div class="slide"><h3>Learn</h3><p>Your academic journey starts here</p></div>
+          <div class="slide"><h3>Grow</h3><p>Build skills for your future</p></div>
+          <div class="slide"><h3>Achieve</h3><p>Reach your goals with MAJU</p></div>
+        </div>
+      <div class="cards">
+        <div class="card">Department<br><strong>{{department}}</strong></div>
+        <div class="card">Student ID<br><strong>{{id}}</strong></div>
+        <div class="card">Registered On<br><strong>{{date}}</strong></div>
+      </div>
+      <div class="card">
+        <h3>Your Profile</h3>
+        <table class="info">
+          <tr><th>Student ID</th><td>{{id}}</td></tr>
+          <tr><th>Full Name</th><td>{{name}}</td></tr>
+          <tr><th>Email</th><td>{{email}}</td></tr>
+          <tr><th>Department</th><td>{{department}}</td></tr>
+          <tr><th>Registration Date</th><td>{{date}}</td></tr>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

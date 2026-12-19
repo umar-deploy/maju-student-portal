@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Student - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>MAJU</h2>
+      <nav>
+        <a class="nav-item" href="/teacher">Dashboard</a>
+        <a class="nav-item active" href="/students">Manage Students</a>
+        <a class="nav-item" href="/logout" onclick="return confirm('Are you sure you want to log out?')">Logout</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1>Edit Student</h1>
+      <div class="card narrow">
+        <p>{{id}}</p>
+        <p class="message">{{message}}</p>
+        <form method="post" action="/students/{{id}}/edit">
+          <label>Full Name <input name="name" value="{{name}}" required></label>
+          <label>Email Address <input type="email" name="email" value="{{email}}" required></label>
+          <label>Department <select name="department">{{{options}}}</select></label>
+          <button class="button">Save Changes</button>
+        </form>
+        <p><a href="/students">Cancel</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

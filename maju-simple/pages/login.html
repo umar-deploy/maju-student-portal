@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login - MAJU Student Management Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <h1>MAJU</h1>
+        <p>Muhammad Ali Jinnah University</p>
+        <div class="carousel">
+          <div class="slide"><h3>Learn</h3><p>Your academic journey starts here</p></div>
+          <div class="slide"><h3>Grow</h3><p>Build skills for your future</p></div>
+          <div class="slide"><h3>Achieve</h3><p>Reach your goals with MAJU</p></div>
+        </div>
+      </div>
+      <div class="auth-form">
+        <p class="portal-title">MAJU Student Management Portal</p>
+        <h2>Student Login</h2>
+        <div class="tabs">
+          <a class="tab active" href="/">Student</a>
+          <a class="tab" href="/teacher-login">Teacher</a>
+        </div>
+        <p class="message">{{message}}</p>
+        <form method="post" action="/login">
+          <label>Email Address <input type="email" name="email" value="{{email}}" required></label>
+          <label>Password <input type="password" name="password" required></label>
+          <button class="button">Login</button>
+        </form>
+        <p>Don't have an account? <a href="/register">Register here</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+                               
